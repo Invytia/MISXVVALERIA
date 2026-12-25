@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis XV Años - Valeria</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--negro:#08080A;--carbon:#141418;--plata:#D9DCE3;--oro:#D4AF62;--oro2:#F6E3AE}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--negro);color:var(--plata);font-family:'Montserrat',sans-serif;font-weight:300;text-align:center;overflow-x:hidden}
+body.cerrado{overflow:hidden}
+.script{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(46px,13vw,70px);line-height:1.2;
+ background:linear-gradient(100deg,var(--oro) 20%,#fff 40%,var(--plata) 50%,var(--oro2) 70%,var(--oro) 90%);background-size:250% 100%;
+ -webkit-background-clip:text;background-clip:text;color:transparent;animation:brillo 6s linear infinite;padding:0 8px}
+@keyframes brillo{to{background-position:-250% 0}}
+.cin{font-family:'Cinzel',serif;letter-spacing:4px;text-transform:uppercase;color:var(--oro);font-size:14px;line-height:1.8}
+.serif{font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.6;max-width:560px;margin:14px auto}
+section{padding:90px 20px;position:relative;display:flex;flex-direction:column;align-items:center;border-bottom:1px solid #d4af6233}
+section:nth-of-type(even){background:radial-gradient(circle at 50% 0,#22222a,var(--carbon) 60%)}
+.r{opacity:0;transform:translateY(45px) scale(.96);filter:blur(6px);transition:1.2s cubic-bezier(.25,1,.5,1)}
+.r.v{opacity:1;transform:none;filter:none}
+.foto{width:100%;max-width:370px;margin:36px auto 0;display:block;border:1px solid var(--oro);padding:8px;border-radius:180px 180px 4px 4px;box-shadow:0 0 35px #d4af6233}
+.btn{display:inline-block;margin-top:24px;padding:16px 30px;border:0;cursor:pointer;background:linear-gradient(110deg,var(--oro),var(--oro2),var(--oro));color:var(--negro);font:500 11px 'Montserrat';letter-spacing:3px;text-transform:uppercase;text-decoration:none;box-shadow:0 0 22px #d4af6255}
+#sobre{position:fixed;inset:0;z-index:100;background:radial-gradient(circle,#26262e,var(--negro) 70%);display:flex;flex-direction:column;justify-content:center;align-items:center;transition:1.2s}
+#sobre.fuera{opacity:0;visibility:hidden;transform:scale(1.15)}
+.env{position:relative;width:300px;height:195px;margin:35px 0;cursor:pointer;border:0;background:linear-gradient(145deg,#f4f5f8,#b9bdc8)}
+.tapa{position:absolute;inset:0 0 auto;height:110px;background:linear-gradient(#e9ebf0,#aeb3bf);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.9s}
+.sello{position:absolute;top:80px;left:124px;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--oro2),var(--oro) 60%,#8a6a28);color:var(--negro);font:30px/52px 'Pinyon Script';transition:.5s}
+.abierto .tapa{transform:rotateX(180deg)}.abierto .sello{opacity:0;transform:scale(2)}
+#hero{min-height:100svh;justify-content:flex-end;background:linear-gradient(#0000 40%,#08080acc 75%,var(--negro)),url('assets/1.jpg') center top/cover;padding-bottom:60px}
+#hero .script{font-size:clamp(80px,25vw,150px)}
+.fx{position:fixed;pointer-events:none;z-index:90;animation:subir linear infinite;bottom:-20px;text-shadow:0 0 8px currentColor;opacity:0}
+@keyframes subir{10%,80%{opacity:.9}to{transform:translateY(-110vh) rotate(360deg)}}
+.chispa{position:fixed;pointer-events:none;z-index:101;color:var(--oro2);animation:estalla 1.4s ease-out forwards}
+@keyframes estalla{to{transform:translate(var(--x),var(--y)) rotate(220deg);opacity:0}}
+.caja{width:100%;max-width:340px;border:1px solid #d4af6266;padding:26px 16px;margin-top:28px;background:#ffffff08}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:16px;font:19px/34px 'Cormorant Garamond'}
+.dia{border-radius:50%;background:var(--oro);color:var(--negro);animation:latido 1.8s infinite}
+@keyframes latido{50%{box-shadow:0 0 20px var(--oro2)}}
+#cuenta{display:flex;gap:10px;margin-top:18px}
+#cuenta div{min-width:68px;border:1px solid #d9dce355;padding:12px 4px;font-size:10px;letter-spacing:2px}
+#cuenta b{display:block;font:600 28px 'Cinzel';color:#fff}
+iframe{width:100%;max-width:520px;border:0;margin-top:24px;border-radius:12px}
+.mapa{height:300px}
+input,select,textarea{width:100%;max-width:380px;margin-top:14px;padding:15px;background:#ffffff0a;border:0;border-bottom:1px solid var(--oro);color:#fff;font:14px 'Montserrat';text-align:center}
+option{color:#000}
+#musica{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));width:50px;height:50px;border-radius:50%;z-index:95;border:0;background:var(--oro);font-size:20px;cursor:pointer;display:none}
+footer{padding:40px 20px 90px;font-size:10px;letter-spacing:4px;color:var(--plata)}
+@media(prefers-reduced-motion:reduce){.fx,.script,.dia{animation:none}.r{transition:none}}
+</style>
+</head>
+<body class="cerrado">
+<audio id="audio" src="assets/song.mp3" loop></audio>
+<button id="musica" aria-label="Controlar música">❚❚</button>
+
+<div id="sobre">
+  <p class="cin">Mis XV años</p>
+  <h1 class="script">Valeria</h1>
+  <button class="env" aria-label="Abrir invitación"><span class="tapa"></span><span class="sello">V</span></button>
+  <p class="cin">Toca para abrir</p>
+</div>
+
+<main>
+<section id="hero">
+  <p class="cin r">Mis XV años</p>
+  <h1 class="script r">Valeria</h1>
+  <p class="cin r">27 de febrero de 2027</p>
+</section>
+
+<section>
+  <p class="serif r"><em>“Hay momentos que se sueñan toda la vida y este es uno de ellos. Con el corazón lleno de alegría, te invito a celebrar mis XV años.”</em></p>
+  <img class="foto r" src="assets/2.jpg" alt="Valeria">
+</section>
+
+<section>
+  <h2 class="script r">Reserva la fecha</h2>
+  <div class="caja r"><p class="cin">Febrero 2027</p><div class="grid" id="cal"><b>D</b><b>L</b><b>M</b><b>M</b><b>J</b><b>V</b><b>S</b></div></div>
+  <p class="cin r" style="margin-top:36px">Cuenta atrás</p>
+  <div id="cuenta" class="r"><div><b>00</b>DÍAS</div><div><b>00</b>HRS</div><div><b>00</b>MIN</div><div><b>00</b>SEG</div></div>
+  <a class="btn r" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Valeria&dates=20270228T010000Z/20270228T080000Z">Agendar evento</a>
+</section>
+
+<section>
+  <h2 class="script r">Mis padres</h2>
+  <p class="serif r">Manuel Alejandro Palacios Parada<br>&amp;<br>Alba Marlene Vázquez Torres</p>
+  <img class="foto r" src="assets/3.jpg" alt="Valeria y su familia">
+  <h2 class="script r" style="margin-top:50px">Mis padrinos</h2>
+  <p class="serif r">Raúl Iván Palacios Parada<br>&amp;<br>Dulce Talía Escobar González</p>
+  <img class="foto r" src="assets/4.jpg" alt="Valeria">
+</section>
+
+<section>
+  <h2 class="script r">Itinerario</h2>
+  <p class="cin r">7:00 p.m.</p><p class="serif r">Ceremonia religiosa</p>
+  <p class="cin r">8:30 p.m.</p><p class="serif r">Recepción</p>
+  <img class="foto r" src="assets/5.jpg" alt="Valeria">
+</section>
+
+<section>
+  <h2 class="script r">Ceremonia</h2>
+  <p class="cin r">Parroquia La Gran Madre de Dios<br>7:00 p.m.</p>
+  <p class="serif r">Calle Tuero Molina #777, entre Av. La Fragua y 22 de Marzo, Veracruz, Ver.</p>
+  <iframe class="mapa r" loading="lazy" title="Mapa de la parroquia" src="https://maps.google.com/maps?q=19.179576,-96.1319797&z=17&output=embed"></iframe>
+  <a class="btn r" target="_blank" href="https://maps.app.goo.gl/f529iBWiHzBz4VaS9">Cómo llegar a la iglesia</a>
+</section>
+
+<section>
+  <h2 class="script r">Recepción</h2>
+  <p class="cin r">Salón Kleps<br>8:30 p.m.</p>
+  <p class="serif r">Calle Campeche #205 esq. Marte, Jardines de Mocambo, Boca del Río, Ver.</p>
+  <iframe class="mapa r" loading="lazy" title="Mapa del salón" src="https://maps.google.com/maps?q=19.150983,-96.1118863&z=17&output=embed"></iframe>
+  <a class="btn r" target="_blank" href="https://maps.app.goo.gl/tcUmr5G41LYXsvvX8">Cómo llegar al salón</a>
+</section>
+
+<section>
+  <h2 class="script r">Código de vestimenta</h2>
+  <p class="cin r" style="font-size:36px">Formal</p>
+  <img class="foto r" src="assets/6.jpg" alt="Valeria">
+  <h2 class="script r" style="margin-top:60px">Lluvia de sobres</h2>
+  <p class="r" style="font-size:54px">✉️</p>
+  <p class="serif r">Tu presencia es mi mayor regalo. Si deseas tener un detalle conmigo, habrá lluvia de sobres.</p>
+</section>
+
+<section>
+  <h2 class="script r">Nuestra playlist</h2>
+  <p class="serif r">Agrega las canciones que quieres bailar esta noche.</p>
+  <iframe class="r" height="352" loading="lazy" title="Playlist de Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/playlist/4yCtxsXPL8iO5zZelFGJBK?utm_source=generator&si=bf43a05cd4e243bc"></iframe>
+  <a class="btn r" target="_blank" href="https://open.spotify.com/playlist/4yCtxsXPL8iO5zZelFGJBK?si=29d7638b027d4169&pt=a239d069b558e138a0f0406ce1c0e44b">Agregar canciones</a>
+</section>
+
+<section>
+  <h2 class="script r">Galería en vivo</h2>
+  <p class="serif r">Comparte las fotos y videos que tomes esa noche en nuestro álbum digital. Te sugerimos tener la app de Google Drive.</p>
+  <a class="btn r" target="_blank" href="https://drive.google.com/drive/folders/13pYtFF5cAaImvHvlS471w_bBcRrWxVRE?usp=sharing">Subir mis fotos</a>
+</section>
+
+<section>
+  <div id="pase" class="caja r" hidden style="margin-bottom:50px">
+    <p class="cin">Pase Invytia</p><p class="serif">Pases asignados</p>
+    <p id="num" class="script" style="font-size:90px"></p><p style="font-size:10px;letter-spacing:2px">MUESTRA ESTA PANTALLA AL LLEGAR</p>
+  </div>
+  <h2 class="script r">Confirma tu asistencia</h2>
+  <input id="nombre" class="r" placeholder="Tu nombre y apellido" aria-label="Nombre">
+  <select id="asiste" class="r" aria-label="Asistencia"><option value="">¿Nos acompañarás?</option><option value="si">Con gusto asistiré</option><option value="no">No me será posible</option></select>
+  <select id="cuantos" hidden aria-label="Número de personas"></select>
+  <button class="btn r" id="rsvp">Confirmar por WhatsApp</button>
+  <h2 class="script r" style="margin-top:70px">Muro de los deseos</h2>
+  <input id="de" class="r" placeholder="De parte de..." aria-label="De parte de">
+  <textarea id="deseo" class="r" rows="4" placeholder="Deja un mensaje para Valeria" aria-label="Mensaje"></textarea>
+  <button class="btn r" id="enviar">Enviar mensaje</button>
+  <p class="script r" style="margin-top:60px">Con amor, Valeria</p>
+</section>
+</main>
+<footer>INVYTIA PREMIUM CONCIERGE</footer>
+
+<script>
+const $=id=>document.getElementById(id), audio=$('audio'), musica=$('musica'), sobre=$('sobre');
+const azar=(a,b)=>a+Math.random()*(b-a);
+function crear(tag,clase,texto,padre=document.body){const e=document.createElement(tag);e.className=clase;e.textContent=texto;padre.appendChild(e);return e}
+
+// Destellos flotantes
+for(let i=0;i<28;i++){const s=crear('span','fx',i%3?'✦':'•');s.style.cssText=`left:${azar(0,98)}vw;font-size:${azar(7,17)}px;color:${i%2?'#F6E3AE':'#D9DCE3'};animation-duration:${azar(9,19)}s;animation-delay:${azar(0,12)}s`}
+
+// Apertura del sobre con explosión de brillos
+sobre.querySelector('.env').onclick=e=>{
+  sobre.classList.add('abierto');
+  audio.play().catch(()=>musica.textContent='♪');
+  for(let i=0;i<60;i++){const c=crear('span','chispa','✦');c.style.cssText=`left:50%;top:55%;font-size:${azar(8,24)}px;--x:${azar(-55,55)}vw;--y:${azar(-55,45)}vh`;setTimeout(()=>c.remove(),1500)}
+  setTimeout(()=>{
+    sobre.classList.add('fuera');document.body.classList.remove('cerrado');musica.style.display='block';
+    const obs=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('v');obs.unobserve(x.target)}}),{threshold:.12});
+    document.querySelectorAll('.r').forEach(el=>obs.observe(el));
+  },1000);
+};
+musica.onclick=()=>{if(audio.paused){audio.play();musica.textContent='❚❚'}else{audio.pause();musica.textContent='♪'}};
+
+// Calendario: febrero 2027 inicia en lunes
+crear('span','','',$('cal'));
+for(let d=1;d<=28;d++)crear('span',d===27?'dia':'',d,$('cal'));
+
+// Cuenta atrás (7:00 p.m., hora del centro de México)
+const meta=new Date('2027-02-27T19:00:00-06:00');
+function contar(){const s=Math.max(0,Math.floor((meta-Date.now())/1000));
+  [s/86400,s/3600%24,s/60%60,s%60].forEach((v,i)=>document.querySelectorAll('#cuenta b')[i].textContent=String(Math.floor(v)).padStart(2,'0'))}
+contar();setInterval(contar,1000);
+
+// Sistema de pases numerados Invytia ?p=n
+const q=new URLSearchParams(location.search);
+let pases=parseInt(q.get('p')||q.get('pases'))||0;
+if(pases>0){$('pase').hidden=false;$('num').textContent=pases}else pases=10;
+for(let i=0;i<=pases;i++){const o=crear('option','',i?`${i} persona${i>1?'s':''}`:'¿Cuántas personas asisten?',$('cuantos'));o.value=i||''}
+$('asiste').onchange=e=>{$('cuantos').hidden=e.target.value!=='si'};
+
+// WhatsApp
+const whats=t=>window.open('https://wa.me/522292098038?text='+encodeURIComponent(t),'_blank');
+$('rsvp').onclick=()=>{
+  const n=$('nombre').value.trim(), a=$('asiste').value, c=$('cuantos').value;
+  if(!n||!a)return alert('Ingresa tu nombre y selecciona una opción.');
+  if(a==='si'&&!c)return alert('Indica cuántas personas asistirán.');
+  whats(a==='si'?`¡Hola! Soy ${n}. Confirmo mi asistencia a los XV años de Valeria. Seremos ${c} persona(s).`:`¡Hola! Soy ${n}. No me será posible asistir a los XV años de Valeria. Gracias por la invitación.`);
+};
+$('enviar').onclick=()=>{
+  const n=$('de').value.trim(), m=$('deseo').value.trim();
+  if(!n||!m)return alert('Ingresa tu nombre y tu mensaje.');
+  whats(`Hola Valeria, soy ${n}. Te envío este mensaje con cariño:\n\n"${m}"`);
+};
+</script>
+</body>
+</html>
