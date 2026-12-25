@@ -29,6 +29,7 @@ section:nth-of-type(even){background:radial-gradient(circle at 50% 0,#22222a,var
 .tapa{position:absolute;inset:0 0 auto;height:110px;background:linear-gradient(#e9ebf0,#aeb3bf);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.9s}
 .sello{position:absolute;top:80px;left:124px;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--oro2),var(--oro) 60%,#8a6a28);color:var(--negro);font:30px/52px 'Pinyon Script';transition:.5s}
 .abierto .tapa{transform:rotateX(180deg)}.abierto .sello{opacity:0;transform:scale(2)}
+.foto.lugar{max-width:520px;height:260px;object-fit:cover;border-radius:12px;margin-top:20px}
 #hero{min-height:100svh;justify-content:flex-end;background:linear-gradient(#0000 40%,#08080acc 75%,var(--negro)),url('assets/1.jpg') center top/cover;padding-bottom:60px}
 #hero .script{font-size:clamp(80px,25vw,150px)}
 .fx{position:fixed;pointer-events:none;z-index:90;animation:subir linear infinite;bottom:-20px;text-shadow:0 0 8px currentColor;opacity:0}
@@ -102,6 +103,7 @@ footer{padding:40px 20px 90px;font-size:10px;letter-spacing:4px;color:var(--plat
   <h2 class="script r">Ceremonia</h2>
   <p class="cin r">Parroquia La Gran Madre de Dios<br>7:00 p.m.</p>
   <p class="serif r">Calle Tuero Molina #777, entre Av. La Fragua y 22 de Marzo, Veracruz, Ver.</p>
+  <img class="foto lugar r" src="assets/iglesia.jpg" alt="Parroquia La Gran Madre de Dios">
   <iframe class="mapa r" loading="lazy" title="Mapa de la parroquia" src="https://maps.google.com/maps?q=19.179576,-96.1319797&z=17&output=embed"></iframe>
   <a class="btn r" target="_blank" href="https://maps.app.goo.gl/f529iBWiHzBz4VaS9">Cómo llegar a la iglesia</a>
 </section>
@@ -110,6 +112,7 @@ footer{padding:40px 20px 90px;font-size:10px;letter-spacing:4px;color:var(--plat
   <h2 class="script r">Recepción</h2>
   <p class="cin r">Salón Kleps<br>8:30 p.m.</p>
   <p class="serif r">Calle Campeche #205 esq. Marte, Jardines de Mocambo, Boca del Río, Ver.</p>
+  <img class="foto lugar r" src="assets/recepcion.jpg" alt="Salón Kleps">
   <iframe class="mapa r" loading="lazy" title="Mapa del salón" src="https://maps.google.com/maps?q=19.150983,-96.1118863&z=17&output=embed"></iframe>
   <a class="btn r" target="_blank" href="https://maps.app.goo.gl/tcUmr5G41LYXsvvX8">Cómo llegar al salón</a>
 </section>
