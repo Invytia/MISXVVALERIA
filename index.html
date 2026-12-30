@@ -6,7 +6,7 @@
 <title>Mis XV Años - Valeria</title>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
 <style>
-:root{--negro:#08080A;--carbon:#141418;--plata:#D9DCE3;--oro:#D4AF62;--oro2:#F6E3AE}
+:root{--negro:#08080A;--carbon:#141418;--plata:#D9DCE3;--oro:#D4AF62;--oro2:#F6E3AE;--lila:#C8A2E8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--negro);color:var(--plata);font-family:'Montserrat',sans-serif;font-weight:300;text-align:center;overflow-x:hidden}
@@ -22,6 +22,8 @@ section:nth-of-type(even){background:radial-gradient(circle at 50% 0,#22222a,var
 .r{opacity:0;transform:translateY(45px) scale(.96);filter:blur(6px);transition:1.2s cubic-bezier(.25,1,.5,1)}
 .r.v{opacity:1;transform:none;filter:none}
 .foto{width:100%;max-width:370px;margin:36px auto 0;display:block;border:1px solid var(--oro);padding:8px;border-radius:180px 180px 4px 4px;box-shadow:0 0 35px #d4af6233}
+.foto.vestimenta{border-radius:12px}
+.lila{color:var(--lila);font-weight:500}
 .btn{display:inline-block;margin-top:24px;padding:16px 30px;border:0;cursor:pointer;background:linear-gradient(110deg,var(--oro),var(--oro2),var(--oro));color:var(--negro);font:500 11px 'Montserrat';letter-spacing:3px;text-transform:uppercase;text-decoration:none;box-shadow:0 0 22px #d4af6255}
 #sobre{position:fixed;inset:0;z-index:100;background:radial-gradient(circle,#26262e,var(--negro) 70%);display:flex;flex-direction:column;justify-content:center;align-items:center;transition:1.2s}
 #sobre.fuera{opacity:0;visibility:hidden;transform:scale(1.15)}
@@ -120,6 +122,8 @@ footer{padding:40px 20px 90px;font-size:10px;letter-spacing:4px;color:var(--plat
 <section>
   <h2 class="script r">Código de vestimenta</h2>
   <p class="cin r" style="font-size:36px">Formal</p>
+  <p class="serif r">El color <span class="lila">lila</span> está reservado para la quinceañera.</p>
+  <img class="foto vestimenta r" src="assets/vestimenta.jpg" alt="Guía del código de vestimenta">
   <img class="foto r" src="assets/6.jpg" alt="Valeria">
   <h2 class="script r" style="margin-top:60px">Lluvia de sobres</h2>
   <p class="r" style="font-size:54px">✉️</p>
